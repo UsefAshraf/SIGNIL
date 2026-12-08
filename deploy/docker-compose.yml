@@ -1,0 +1,9 @@
+services:
+  signil:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    container_name: signil
+    restart: unless-stopped
+    ports:
+      - "8085:80"   # change 8085 if that port is taken on the server
