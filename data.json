@@ -1,0 +1,621 @@
+{
+  "names": {
+    "groups": [
+      {
+        "title_ar": "المشاركون في ورشة عمل القاموس الإشاري المصري",
+        "title_en": "Egyptian Sign Dictionary Workshop Participants",
+        "members": [
+          {
+            "name": "ابانوب لطفى هندى فهمى",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "احمد امين محمد عبدالعزيز",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "احمد حسين سيد حسانين",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "احمد سامى عزمى محمد سامى عزام",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "احمد محمود شعبان صالحين",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "اسلام محمود احمد محمودخشبه",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "الشيماء محمد احمد محمد عطيه البحراوى",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "امانى احمد حسين احمد حسين عوض الله",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "آيه سمير حامد محمد ابوالعلا",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "اسراء ناجى وهبه مختار الزغيبى",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "آلاء سامى عبدالسميع محمد عبدالله",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "بولا رياض حليم فؤاد",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "جمال محمود محمد محمود احمد",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "جهاد محمد بخيت احمد",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "خالد اسامه محمود شعبان صالحين",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "دسوقى محمد دسوقى ابوالحمد",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "دعاء السيد محمد السيد",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "دينا عبدالله عبدالوهاب صابر",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "رضا عبدالمنعم على منصور",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "رضوان مصطفى رضوان محمد",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "روان نصر فريد احمد على",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "سامى سعيد محمد جميل",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "سعيد سامى سعيد محمد عيساوى",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "سيف صلاح الدين عبده خليل",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "سيلفيا سامى كامل جورجى",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "صفاء منتصر محمد عمر عامر",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "طارق حسين سيد حسانين",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "طه محمد لطفى محمد احمد",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "عبدالرحمن احمد محمد يس",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "عبدالظاهر احمد عبدالظاهر عبدالحفيظ",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "عبير منير جيد يوسف",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "علا على علام محمود",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "على مصطفى على مصطفى",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "على رجب الصادق خلف",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "على صلاح على عبدالعزيز",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "عمر هشام ابراهيم على",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "عمرو جابر عمر محمد عامر",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "عمرو سعيد عبدالحفيظ عبدالسميع",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "عمرو عباس عبدالفتاح ابراهيم",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "عيد محمد حسن عمر",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "فاطمه محمود حسن احمد عبدالمولى",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "فيروز محمد السيد محمد",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "كريم اسامه محمود شعبان صالحين",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "ماجد جرجس صادق عوض",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "مايكل عصام عزيز فؤاد",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "مجدى صابر جوده عبدالغفار عيد",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "محمد خالد سيد فهيم",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "محمد صلاح الدين ابراهيم ابوالنور",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "محمد صلاح فتح الله عيسى",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "محمد عبدالرؤوف محمد حسن",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "محمد على كامل على",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "محمد هانى ابوالفتوح محمد باظه",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "محمد ياسر محمد احمد التهامى",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "محمود احمد ابراهيم عوض",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "محمود احمد حسبو جوده",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "محمود حسين على محمود",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "محمود عبدالرازق محمود حسن",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "محمود فتحى عبدالجليل عبدالغنى الحسنى",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "محمود محمد محمود فتحى",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "مروان علاء الدين عبد الحليم محمود",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "مروه ناصر عبدالحميد عبدالقادر",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "مريم رضا الشربينى السعيد الصعيدى",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "مريم مصطفى مصطفى صيام",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "مصطفى سعد خير اسماعيل",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "مصطفى هشام برهوم عبدالرحيم",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "منة الله هشام محمد توفيق",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "مياده امام محمد سليم",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "ناجى ادوارد غبريال حنا",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "ناريمان عبدالسلام سيد محمد المهدى",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "نجلاء محمد طلعت عبداللطيف محمد دغيدى",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "نعمه محمد لطفى محمد احمد",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "هاجر علاء الدين على حيدر",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "هشام محمد احمد محمد احمد خليفه",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "هشام هانى ابراهيم ابراهيم سلطح",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "هند علاء الدين على حيدر",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "هيام علاء الدين السيد محمد",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "يمنى فكرى على مرسى زعبل",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "يوسف احمد محمد ابراهيم",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "نبيله عبدالكريم عبدالكريم باشا",
+            "role_ar": "",
+            "role_en": ""
+          },
+          {
+            "name": "ناديه عبدالله عبدالهادى محمد",
+            "role_ar": "",
+            "role_en": ""
+          }
+        ]
+      }
+    ]
+  },
+  "videos": {
+    "pages": {
+      "hero": "videos/hero.mp4",
+      "honor": "videos/honor.mp4",
+      "dictionary": "videos/dictionary.mp4",
+      "companion": "videos/companion.mp4",
+      "avatar-demo": "videos/avatar-demo.mp4"
+    },
+    "signs": [
+      {
+        "ar": "مرحبًا",
+        "en": "Hello",
+        "cat": "greet",
+        "video": ""
+      },
+      {
+        "ar": "شكرًا",
+        "en": "Thank you",
+        "cat": "greet",
+        "video": ""
+      },
+      {
+        "ar": "مع السلامة",
+        "en": "Goodbye",
+        "cat": "greet",
+        "video": ""
+      },
+      {
+        "ar": "صباح الخير",
+        "en": "Good morning",
+        "cat": "greet",
+        "video": ""
+      },
+      {
+        "ar": "أم",
+        "en": "Mother",
+        "cat": "family",
+        "video": ""
+      },
+      {
+        "ar": "أب",
+        "en": "Father",
+        "cat": "family",
+        "video": ""
+      },
+      {
+        "ar": "أخ",
+        "en": "Brother",
+        "cat": "family",
+        "video": ""
+      },
+      {
+        "ar": "أخت",
+        "en": "Sister",
+        "cat": "family",
+        "video": ""
+      },
+      {
+        "ar": "أسرة",
+        "en": "Family",
+        "cat": "family",
+        "video": ""
+      },
+      {
+        "ar": "طبيب",
+        "en": "Doctor",
+        "cat": "health",
+        "video": ""
+      },
+      {
+        "ar": "مستشفى",
+        "en": "Hospital",
+        "cat": "health",
+        "video": ""
+      },
+      {
+        "ar": "دواء",
+        "en": "Medicine",
+        "cat": "health",
+        "video": ""
+      },
+      {
+        "ar": "ألم",
+        "en": "Pain",
+        "cat": "health",
+        "video": ""
+      },
+      {
+        "ar": "مدرسة",
+        "en": "School",
+        "cat": "edu",
+        "video": ""
+      },
+      {
+        "ar": "معلّم",
+        "en": "Teacher",
+        "cat": "edu",
+        "video": ""
+      },
+      {
+        "ar": "كتاب",
+        "en": "Book",
+        "cat": "edu",
+        "video": ""
+      },
+      {
+        "ar": "جامعة",
+        "en": "University",
+        "cat": "edu",
+        "video": ""
+      },
+      {
+        "ar": "طوارئ",
+        "en": "Emergency",
+        "cat": "emerg",
+        "video": ""
+      },
+      {
+        "ar": "إسعاف",
+        "en": "Ambulance",
+        "cat": "emerg",
+        "video": ""
+      },
+      {
+        "ar": "شرطة",
+        "en": "Police",
+        "cat": "emerg",
+        "video": ""
+      },
+      {
+        "ar": "حريق",
+        "en": "Fire",
+        "cat": "emerg",
+        "video": ""
+      },
+      {
+        "ar": "ماء",
+        "en": "Water",
+        "cat": "daily",
+        "video": ""
+      },
+      {
+        "ar": "طعام",
+        "en": "Food",
+        "cat": "daily",
+        "video": ""
+      },
+      {
+        "ar": "عمل",
+        "en": "Work",
+        "cat": "daily",
+        "video": ""
+      },
+      {
+        "ar": "بيت",
+        "en": "Home",
+        "cat": "daily",
+        "video": ""
+      },
+      {
+        "ar": "كيف حالك؟",
+        "en": "How are you?",
+        "cat": "phrase",
+        "video": ""
+      },
+      {
+        "ar": "أحتاج مساعدة",
+        "en": "I need help",
+        "cat": "phrase",
+        "video": ""
+      },
+      {
+        "ar": "ما اسمك؟",
+        "en": "What is your name?",
+        "cat": "phrase",
+        "video": ""
+      },
+      {
+        "ar": "لا أفهم، أعد من فضلك",
+        "en": "I don't understand, please repeat",
+        "cat": "phrase",
+        "video": ""
+      }
+    ],
+    "guide": {
+      "home": "videos/guide-home.mp4",
+      "honor": "videos/guide-honor.mp4",
+      "dictionary": "videos/guide-dictionary.mp4",
+      "companion": "videos/guide-companion.mp4"
+    }
+  },
+  "guide": {
+    "home": {
+      "ar": "مرحبًا بك في SIGNIL. من هذه الصفحة تتعرّف على المنصة وتدخل إلى خدماتها الثلاث: لوحة الشرف، والقاموس، والمساعد الذكي.",
+      "en": "Welcome to SIGNIL. This page introduces the platform and leads to its three services: the Hall of Honor, the Dictionary and the AI Companion."
+    },
+    "honor": {
+      "ar": "هذه لوحة الشرف. هنا أسماء من شاركوا في إعداد القاموس الإشاري المصري.",
+      "en": "This is the Hall of Honor. It lists the people who took part in building the Egyptian sign dictionary."
+    },
+    "dictionary": {
+      "ar": "هذا هو القاموس. اكتب كلمة في خانة البحث أو اختر تصنيفًا، ثم اضغط على الكلمة لمشاهدة إشارتها.",
+      "en": "This is the dictionary. Type a word in the search box or pick a category, then tap a word to watch its sign."
+    },
+    "companion": {
+      "ar": "هذه صفحة المساعد الذكي، وهي قيد التطوير. شغّل الكاميرا للتجربة؛ وقريبًا يحوّل المساعد الإشارة إلى صوت والصوت إلى إشارة.",
+      "en": "This is the AI Companion page, still in development. Turn on the camera to try it; soon it will turn sign into voice and voice into sign."
+    }
+  }
+}
